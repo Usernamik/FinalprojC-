@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AutoService.Data/AutoService.Core.csproj" />
+  <Project Path="AutoService.Repositories/AutoService.Repositories.csproj" />
+  <Project Path="AutoService.Services/AutoService.Services.csproj" />
+  <Project Path="AutoService.UI/AutoService.UI.csproj" />
+</Solution>
